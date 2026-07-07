@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Kelibia service area",
+    "note": "Covers Kelibia neighborhoods, beaches (incl. Mansoura) and the fishing port. Excludes Hammam El Ghezaz and Azmour. To use an official boundary, replace this ring and mirror it in src/config/serviceArea.ts and database/migrations/0011_service_area.sql."
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [11.060, 36.880],
+        [11.095, 36.886],
+        [11.120, 36.875],
+        [11.132, 36.852],
+        [11.124, 36.834],
+        [11.100, 36.820],
+        [11.070, 36.821],
+        [11.055, 36.845],
+        [11.060, 36.880]
+      ]
+    ]
+  }
+}

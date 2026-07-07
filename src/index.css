@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Design tokens.
+ * Colors are stored as raw "R G B" triplets so Tailwind's `<alpha-value>`
+ * modifier works (e.g. `bg-brand/40`). Light and dark each define the full
+ * set; the `.dark` class on <html> swaps them.
+ */
+@layer base {
+  :root {
+    --color-brand: 255 193 7; /* #FFC107 Taxi Yellow */
+    --color-brand-fg: 18 18 18; /* text on brand */
+    --color-ink: 18 18 18; /* #121212 primary text */
+    --color-surface: 248 249 251; /* #F8F9FB app background */
+    --color-card: 255 255 255; /* white cards */
+    --color-border: 229 231 235; /* hairline borders */
+    --color-muted: 107 114 128; /* secondary text */
+    --color-success: 46 204 113; /* #2ECC71 */
+    --color-danger: 255 59 48; /* #FF3B30 */
+    --color-warning: 255 149 0; /* #FF9500 */
+  }
+
+  .dark {
+    --color-brand: 255 193 7;
+    --color-brand-fg: 18 18 18;
+    --color-ink: 244 244 245;
+    --color-surface: 12 12 14;
+    --color-card: 24 24 27;
+    --color-border: 39 39 42;
+    --color-muted: 161 161 170;
+    --color-success: 46 204 113;
+    --color-danger: 255 69 58;
+    --color-warning: 255 159 10;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+    margin: 0;
+  }
+
+  /* Respect users who prefer reduced motion. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
